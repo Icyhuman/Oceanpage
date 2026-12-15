@@ -125,12 +125,14 @@ section {
   background-color: var(--bgcolor);
   width: 320px;
   overflow: hidden;
+  position: relative;
 }
 .cards article img {
   width: 100%;
   object-fit: cover;
   height: 200px;
 }
+
 .textplusfig::after {
   content: "";
   display: table;
@@ -175,10 +177,15 @@ footer h3 {
   text-align: center;
 }
 
-#sidebarwrapper{
-    display: flex; align-items: start; width: 95%; margin: auto; height: fit-content; justify-content: space-between;
+#sidebarwrapper {
+  display: flex;
+  align-items: start;
+  width: 95%;
+  margin: auto;
+  height: fit-content;
+  justify-content: space-between;
 }
-main{
+main {
   width: 95%;
   margin: auto;
 }
@@ -207,3 +214,10 @@ section::after {
   display: table;
   clear: both;
 }
+
+.tourcard{
+  padding-bottom: 1.5rem;
+}
+.price{position: absolute;bottom: 0px;
+width: 100%;padding-right: 5px;}
+.price p{width: 100%;text-align: end; margin-right: 5px;}

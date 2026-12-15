@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost at sea</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imgs/boat.svg" type="image/x-icon">
+    <meta name="description"
+        content="A fictional booking webpage for boat tours, no real boat tours can be ordered here">
+</head>
+
+<body>
+    <header>
+        <h1>LOST AT SEA</h1>
+        <p class="tagline">Set out to sea with us!</p>
+    </header>
+    <nav>
+        <ul id="navbar">
+            <li class="nav-item">
+                <a href="index.html">
+                    <p>About</p>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="captainslog.html">
+                    <p>Captain's log</p>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#">
+                    <p>Meet the crew</p>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="boattours.html">
+                    <p>Boat tours</p>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Book your boat tour today!</h2>
+            <p>Here at Lost at Sea™, we seek to provide excellent ocean tours, even if the captain sometimes gets a bit melancholic and starts pondering his purpose in this world. Because one thing is clear; our purpose is to offer you an unforgettable experience of the ocean!
+Whether you wish to admire the ocean from afar, or thoroughly immerse yourself in the cold dark waves, we have the perfect tour for you!
+            </p>
+            <div class="cards">
+                <article class="tourcard">
+                    <img src="imgs/coast.jpg" alt="C coastal view">
+                    <h3>Coastal wandering</h3>
+                    <p>Is the true depths of the ocean a little intimidating? Admire it from afar with this coastal hike!</p>
+                    <div class="price"><p>Price: 450kr per person</p></div>
+                </article>
+                <article class="tourcard">
+                    <img src="imgs/whale.jpg" alt="A whale emerging from the ocean">
+                    <!--Insert "your mom" joke here-->
+                    <h3>Whale watching</h3>
+                    <p>Whales are beautiful creatures, and we will bring you to them. Only available on select days.</p>
+                    <div class="price"><p>Price: 450kr per person</p></div>
+                </article>
+                <article class="tourcard">
+                    <img src="imgs/sailboat.jpg" alt="A sailboat at sea">
+                    <h3>Sailing day</h3>
+                    <p>Enjoy a calm day on the sea with the sailing package! Lunch not included.</p>
+                    <div class="price"><p>Price: 450kr per person</p></div>
+                </article>
+                <article class="tourcard">
+                    <img src="imgs/underwater.jpg"
+                        alt="An underwater photograph of a fish">
+                    <h3>Explore the depths</h3>
+                    <p>Our diving tour lets you truly immerse yourself in the mysteries of the ocean</p>
+                    <div class="price"><p>Price: 450kr per person</p></div>
+                </article>
+            </div>
+            <div id="bookingform">
+                <form action="">
+                    <label for="date">Velg dato:</label>
+                    <input type="date" name="date" id="date">
+                    <br>
+                    <label for="artform">Velg kunstform:</label>
+                    <select id="artform" name="artform">
+                        <option value="mosaikk kunst">mosaikk kunst - 400kr</option>
+                        <option value="akvarellmaling">akvarellmaling - 200kr</option>
+                        <option value="lerretsmaling">lerretsmaling - 300kr</option>
+                    </select>
+                    <br>
+                    <label for="amount">Antall personer:</label>
+                    <input type="number" name="amount" id="amount" placeholder="1">
+                    <br>
+                    <label for="email">E-post:</label>
+                    <input type="email" name="email" id="email" placeholder="Jerma@rightclick.gg">
+                    <br>
+                    <button>Reserver din time</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div id="footinfo">
+            <ul id="footlinks">
+                <li class="nav-item">
+                    <a href="#">
+                        <p>Sitemap</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <p>FAQ</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <p>Home</p>
+                    </a>
+                </li>
+            </ul>
+            <p>For inquiries, praise, programming advice or simply a conversation,<br> please reach out at
+                placeholdermail@fake.com</p>
+        </div>
+        <h3>© Welcome to Snowcape, 2026 - </h3>
+    </footer>
+</body>
+
+</html>
