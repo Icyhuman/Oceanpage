@@ -1,0 +1,204 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "Special elite";
+  src: url(fonts/SpecialElite-Regular.ttf);
+}
+@font-face {
+  font-family: "Faculty glyphic";
+  src: url(fonts/FacultyGlyphic-Regular.ttf);
+}
+
+:root {
+  --cooltext: "Special elite";
+  --basetext: "Faculty glyphic";
+  --borders: rgb(2, 55, 178);
+  --textcolor: rgb(9, 65, 138);
+  --bgcolor: rgba(223, 230, 255, 0.92);
+}
+body {
+  background-image: url(imgs/oceanbg.jpg);
+  background-size: cover;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--cooltext);
+  color: var(--textcolor);
+}
+p {
+  font-family: var(--basetext);
+  color: var(--textcolor);
+  margin-block: 1rem;
+}
+
+header {
+  padding: 5px;
+  width: 95%;
+  aspect-ratio: 16 / 1;
+  margin: 20px auto 0px auto;
+  border-radius: 15px 15px 0px 0px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+  border-bottom: 0px;
+}
+h1 {
+  width: 100%;
+  text-align: center;
+  font-size: 120px;
+  color: var(--textcolor);
+}
+.tagline {
+  width: 80%;
+  margin-left: 20%;
+  text-align: center;
+  font-size: 24px;
+  margin-top: -40px;
+}
+nav {
+  padding: 0px;
+  width: 95%;
+  margin: auto;
+  min-width: fit-content;
+  border-radius: 0px 0px 15px 15px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+  border-top: 0px;
+  position: sticky;
+  top: 0px;
+  display: flex;
+  justify-content: center;
+}
+
+#navbar {
+  margin: auto;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-item a {
+  color: black;
+}
+
+.nav-item a {
+  text-decoration: none;
+  padding: 10px 10px;
+}
+.nav-item a p {
+  font-family: var(--cooltext);
+  font-size: larger;
+}
+.nav-item a p:hover {
+  text-decoration: wavy underline;
+}
+
+h2 {
+  width: 100%;
+  text-align: center;
+}
+section {
+  padding: 5px;
+  margin: 20px auto;
+  border-radius: 15px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 15px 20px;
+  gap: 20px;
+}
+.cards article {
+  border-radius: 10px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+  width: 320px;
+  overflow: hidden;
+}
+.cards article img {
+  width: 100%;
+  object-fit: cover;
+  height: 200px;
+}
+.textplusfig::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+figure {
+  display: flex;
+  flex-direction: column;
+  max-width: 60%;
+  float: right;
+  font-family: var(--basetext);
+  color: var(--textcolor);
+  padding-inline: 10px;
+}
+caption {
+  font-family: var(--basetext);
+  color: var(--textcolor);
+}
+
+footer {
+  padding: 5px;
+  width: 95%;
+  margin: 20px auto;
+  border-radius: 15px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+}
+#footlinks {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+#footlinks li a p {
+  text-decoration: underline;
+}
+#footinfo {
+  display: flex;
+  justify-content: space-between;
+}
+footer h3 {
+  width: 100%;
+  text-align: center;
+}
+
+#sidebarwrapper{
+    display: flex; align-items: start; width: 95%; margin: auto; height: fit-content; justify-content: space-between;
+}
+#sbmain {
+  width: calc(100% - 220px);
+}
+#sidebar {
+  width: 200px;
+  position: sticky;
+  top: 70px;
+  min-width: unset;
+  align-self: flex-start;
+  border-radius: 15px;
+  border: 5px solid var(--borders);
+  margin: 20px 0;
+  padding: 10px;
+}
+#sidenav {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style: none;
+}
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
