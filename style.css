@@ -95,6 +95,7 @@ nav {
 .nav-item a p {
   font-family: var(--cooltext);
   font-size: larger;
+  margin: 0;
 }
 .nav-item a p:hover {
   text-decoration: wavy underline;
@@ -176,6 +177,10 @@ footer h3 {
 
 #sidebarwrapper{
     display: flex; align-items: start; width: 95%; margin: auto; height: fit-content; justify-content: space-between;
+}
+main{
+  width: 95%;
+  margin: auto;
 }
 #sbmain {
   width: calc(100% - 220px);
