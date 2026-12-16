@@ -210,25 +210,73 @@ main {
   gap: 20px;
   list-style: none;
 }
-section::after {/*Lets the box grow to contain float elements, somehow. idk whu yet but hell yeah i guess*/
+section::after {
+  /*Lets the box grow to contain float elements, somehow. idk whu yet but hell yeah i guess*/
   content: "";
   display: table;
   clear: both;
 }
 
-.tourcard{
+.tourcard {
   padding-bottom: 1.5rem;
 }
-.price{position: absolute;bottom: 0px;
-width: 100%;padding-right: 5px;}
-.price p{width: 100%;text-align: end; margin-right: 5px;}
+.price {
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+  padding-right: 5px;
+}
+.price p {
+  width: 100%;
+  text-align: end;
+  margin-right: 5px;
+}
 
-#bookingform{
+#bookingform {
   display: flex;
 }
-.helpfultip{
+.helpfultip {
   margin-block: 0.2rem;
   font-size: small;
   color: rgb(117, 117, 117);
 }
-label{font-family: var(--basetext);}
+label {
+  font-family: var(--basetext);
+  color: var(--textcolor);
+}
+#bookingform {
+  margin: 20px auto;
+  border-radius: 15px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+  width: fit-content;
+}
+form{
+  padding: 5px;
+  width: 22rem;
+}
+#bookingsummary {
+  padding: 5px;
+  border-left: 5px solid var(--borders);
+  width: 22rem;
+}
+dialog{margin: auto;
+  border-radius: 15px;
+  border: 5px solid var(--borders);
+  background-color: var(--bgcolor);
+  width: 40vw;
+height: 40vh;}
+#issues{
+  color: red;
+}
+button{font-family: var(--basetext);
+  border-radius: 5px;
+  padding: 5px;
+  border: 2px solid var(--borders);}
+#bookconfirmdata{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}

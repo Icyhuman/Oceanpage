@@ -78,7 +78,7 @@ Whether you wish to admire the ocean from afar, or thoroughly immerse yourself i
             <div id="bookingform">
                 <form action="">
                     <label for="namefield">Name:</label>
-                    <input type="text" name="namefield" id="namefield" placeholder="Jeremy Elbertson">
+                    <input type="text" name="namefield" id="namefield" placeholder="Johm Smith">
                     <br>
                     <label for="email">E-mail:</label>
                     <input type="email" name="email" id="email" placeholder="Jerma@rightclick.gg">
@@ -88,10 +88,11 @@ Whether you wish to admire the ocean from afar, or thoroughly immerse yourself i
                     <br>
                     <label for="tourtype">Choose your tour:</label>
                     <select id="tourtype" name="tourtype">
-                        <option value="0">Coastal wandering</option>
-                        <option value="1">Whale watching</option>
-                        <option value="2">Sailing day</option>
-                        <option value="3">Explore the depths</option>
+                        <option value="0">Select a tour</option>
+                        <option value="1">Coastal wandering</option>
+                        <option value="2">Whale watching</option>
+                        <option value="3">Sailing day</option>
+                        <option value="4">Explore the depths</option>
                     </select>
                     <br>
                     <label for="amount">No. of people:</label>
@@ -102,11 +103,16 @@ Whether you wish to admire the ocean from afar, or thoroughly immerse yourself i
                     <p id="seltour">Selected tour: none</p>
                     <p id="people">0 people</p>
                     <p id="pricetotal">Total price: 0kr</p>
-                    <p id="issues">tete</p>
+                    <p id="issues">&nbsp; </p>
                     <button id="submit">Complete purchase</button>
                 </div>
                 
             </div>
+            <dialog id="bookingConfirm">
+                <div id="bookconfirmdata">
+                <h2>Booking successful!</h2>
+                <button id="popupclose">Cool!</button></div>
+            </dialog>
         </section>
     </main>
     <footer>

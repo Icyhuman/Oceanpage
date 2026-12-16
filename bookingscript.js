@@ -9,24 +9,18 @@ const people=document.querySelector("#people")
 const issues=document.querySelector("#issues")
 const price=document.querySelector("#pricetotal")
 
-const tours = ["Coastal wandering","Whale watching","Sailing day","Explore the depths"];
-const tourprices = [300,550,375,450];
-namef.addEventListener('input', () => {
-    console.log(namef.value)
-            if(namef.value==="Bertha Smith"){
-                issues.textContent="No Bertha, you are banned after what you did last time"
-            }
-        });
+const tours = ["none","Coastal wandering","Whale watching","Sailing day","Explore the depths"];
+const tourprices = [0,300,550,375,450];
+
 const form=document.querySelector("form")
 form.addEventListener('input', () => {
     validateForm()
         });
-
+validateForm()
 function validateForm(){
     resettext()
     //regex for email validation, from w3schools
     const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    console.log(tour.value)
     let validForm=true
     if(namef.value==="Bertha Smith"){
         issues.textContent="No Bertha, you are banned after what you did last time"
@@ -37,7 +31,15 @@ function validateForm(){
     }else if(!pattern.test(email.value)){
         issues.textContent="Invalid E-mail"
         validForm=false
-    }else if(new Date() > new Date(date.value)){
+    }
+    else if(tour.value==0){
+        issues.textContent="No tour selected yet"
+        validForm=false
+    }else if(date.value==""){
+        issues.textContent="No date given"
+        validForm=false
+    }
+    else if(new Date() > new Date(date.value)){
         issues.textContent="Booking must be in the future"
         validForm=false
     }else if(tour.value==550 && new Date(date.value).getDay()==0){
@@ -48,7 +50,6 @@ function validateForm(){
         issues.textContent="Number of people must be greater than 0"
         validForm=false
     }
-    else{issues.textContent=""}
     if(!validForm){submit.disabled=true}
     else{submit.disabled=false}
 
@@ -60,8 +61,16 @@ function validateForm(){
     }
 }
 function resettext(){
-    issues.textContent=""
-    seltour.textContent="Selected tour: none"
+    submit.disabled=true
+    issues.innerHTML="&nbsp;" //Needed so the space works.
+    seltour.textContent="Selected tour: "+tours[parseInt(tour.value)]
     people.textContent="0 people"
     price.textContent="Total price: 0kr"
 }
+const popup=document.querySelector("#bookingConfirm")
+const popupbtn=document.querySelector("#popupclose")
+popupbtn.addEventListener("click", ()=>{popup.close()})
+submit.addEventListener("click", ()=>{
+    popup.showModal()
+resettext()
+form.reset()})
