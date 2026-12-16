@@ -75,6 +75,7 @@ nav {
   top: 0px;
   display: flex;
   justify-content: center;
+  z-index: 3;
 }
 
 #navbar {
@@ -209,7 +210,7 @@ main {
   gap: 20px;
   list-style: none;
 }
-section::after {
+section::after {/*Lets the box grow to contain float elements, somehow. idk whu yet but hell yeah i guess*/
   content: "";
   display: table;
   clear: both;
@@ -221,3 +222,7 @@ section::after {
 .price{position: absolute;bottom: 0px;
 width: 100%;padding-right: 5px;}
 .price p{width: 100%;text-align: end; margin-right: 5px;}
+
+#bookingform{
+  display: flex;
+}
