@@ -226,3 +226,9 @@ width: 100%;padding-right: 5px;}
 #bookingform{
   display: flex;
 }
+.helpfultip{
+  margin-block: 0.2rem;
+  font-size: small;
+  color: rgb(117, 117, 117);
+}
+label{font-family: var(--basetext);}
