@@ -42,7 +42,7 @@ function validateForm(){
     else if(new Date() > new Date(date.value)){
         issues.textContent="Booking must be in the future"
         validForm=false
-    }else if(tour.value==550 && new Date(date.value).getDay()==0){
+    }else if(tour.value==2 && new Date(date.value).getDay()==0){
         issues.textContent="The whales are sleepy on Sundays and should not be disturbed"
         validForm=false
     }
